@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>आजीविका फ्रेश मेला - प्रीमियम अनुभव</title>
+    <!-- External Dependencies via CDN for GitHub Pages Compatibility -->
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@300;400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
     <style>
@@ -233,7 +234,8 @@
             if (e.target === this) closeModal();
         });
 
-        renderStalls();
+        // Initialize on page load
+        window.addEventListener('DOMContentLoaded', renderStalls);
     </script>
 </body>
 </html>
